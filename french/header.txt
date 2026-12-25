@@ -1,0 +1,9 @@
+## name: French
+## code: fr
+## common: LE LES UN UNE DES DU ET EST DANS POUR QUI QUE SUR AVEC MES TES SES NOUS VOUS IL JE TU NE CE AUX
+## French pronunciations for xLights, by FrenchMakers and contributors - CC BY 4.0
+## https://github.com/frenchmakers/xlights-lyric-dictionaries
+## Adapted from the French MFA dictionary v3.0.0, by Michael McAuliffe and Morgan Sonderegger - CC BY 4.0
+## Montreal Forced Aligner, https://github.com/MontrealCorpusTools/mfa-models
+## https://creativecommons.org/licenses/by/4.0/
+## Changes: phones renamed to FR_ codes, one pronunciation per word, capitals, elided and inflected forms added.

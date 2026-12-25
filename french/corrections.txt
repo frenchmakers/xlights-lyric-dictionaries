@@ -1,0 +1,8 @@
+# Corrections and additions to words.txt. A word here replaces the one in words.txt.
+# One word per line, then its sounds (see README.md). Lines that start with # are ignored.
+ECLIPSENT  FR_E FR_K FR_L FR_I FR_P FR_S
+ELIMINENT  FR_E FR_L FR_I FR_M FR_I FR_N
+ENVENIMENT  FR_AN FR_V FR_N FR_I FR_M
+MANIPULENT  FR_M FR_A FR_N FR_I FR_P FR_U FR_L
+ÉCLIPSENT  FR_E FR_K FR_L FR_I FR_P FR_S
+ÉLIMINENT  FR_E FR_L FR_I FR_M FR_I FR_N

@@ -1,0 +1,24 @@
+name: New language / Nouvelle langue
+description: Ask for a language, or offer to help with one. / Demander une langue, ou proposer son aide.
+labels: [language]
+body:
+  - type: input
+    id: language
+    attributes:
+      label: Language / Langue
+    validations:
+      required: true
+  - type: dropdown
+    id: help
+    attributes:
+      label: Can you test it on a song? / Pouvez-vous le tester sur une chanson ?
+      description: A language is only published once someone who speaks it has checked it. / Une langue n'est publiée qu'après l'avis d'une personne qui la parle.
+      options:
+        - "Yes, I speak it / Oui, je la parle"
+        - "No / Non"
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Do you know a dictionary with a free licence? / Connaissez-vous un dictionnaire sous licence libre ?

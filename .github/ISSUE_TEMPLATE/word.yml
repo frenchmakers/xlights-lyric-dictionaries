@@ -1,0 +1,25 @@
+name: Missing or wrong word / Mot manquant ou faux
+description: A word has no phonemes, or the mouths don't match. / Un mot n'a pas de phonèmes, ou les bouches ne vont pas.
+labels: [word]
+body:
+  - type: input
+    id: language
+    attributes:
+      label: Language / Langue
+      value: French
+    validations:
+      required: true
+  - type: textarea
+    id: words
+    attributes:
+      label: Word or words / Mot ou mots
+      description: Only the words, please, not the lyrics of a song. / Seulement les mots, pas les paroles de la chanson.
+    validations:
+      required: true
+  - type: textarea
+    id: sound
+    attributes:
+      label: How is it pronounced? / Comment ça se prononce ?
+      description: In your own words, for example "rhymes with ...". / Avec vos mots, par exemple « rime avec ... ».
+    validations:
+      required: true
